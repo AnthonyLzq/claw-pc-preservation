@@ -1,0 +1,12 @@
+Windows Registry Editor Version 5.00
+
+; Claw (1997) registry values as written by the ClawSetup fan installer.
+; Replace <username> with your Windows user name before importing.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Monolith Productions\Claw\1.0]
+"Disable DVD Movies"=dword:00000001
+"User Name"="<username>"
+"User Location"="WORKGROUP"
+"User Email"="none"
+"WorkingDirectory"="C:\\Games\\Claw"
+"StartMenu"="Monolith Games"
